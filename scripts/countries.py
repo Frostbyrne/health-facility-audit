@@ -1,0 +1,58 @@
+# WHO 'Country' label -> (ISO3 used for output, ISO2 for the Overpass area, NE ADM0_A3 codes to union)
+COUNTRIES = {
+    "Angola": ("AGO", "AO", ["AGO"]),
+    "Benin": ("BEN", "BJ", ["BEN"]),
+    "Botswana": ("BWA", "BW", ["BWA"]),
+    "Burkina Faso": ("BFA", "BF", ["BFA"]),
+    "Burundi": ("BDI", "BI", ["BDI"]),
+    "Cameroon": ("CMR", "CM", ["CMR"]),
+    "Cape Verde": ("CPV", "CV", ["CPV"]),
+    "Central African Republic": ("CAF", "CF", ["CAF"]),
+    "Chad": ("TCD", "TD", ["TCD"]),
+    "Comoros": ("COM", "KM", ["COM"]),
+    "Congo": ("COG", "CG", ["COG"]),
+    "Cote d'Ivoire": ("CIV", "CI", ["CIV"]),
+    "Democratic Republic of the Congo": ("COD", "CD", ["COD"]),
+    "Djibouti": ("DJI", "DJ", ["DJI"]),
+    "Equatorial Guinea": ("GNQ", "GQ", ["GNQ"]),
+    "Eritrea": ("ERI", "ER", ["ERI"]),
+    "eSwatini": ("SWZ", "SZ", ["SWZ"]),
+    "Ethiopia": ("ETH", "ET", ["ETH"]),
+    "Gabon": ("GAB", "GA", ["GAB"]),
+    "Gambia": ("GMB", "GM", ["GMB"]),
+    "Ghana": ("GHA", "GH", ["GHA"]),
+    "Guinea": ("GIN", "GN", ["GIN"]),
+    "Guinea Bissau": ("GNB", "GW", ["GNB"]),
+    "Kenya": ("KEN", "KE", ["KEN"]),
+    "Lesotho": ("LSO", "LS", ["LSO"]),
+    "Liberia": ("LBR", "LR", ["LBR"]),
+    "Madagascar": ("MDG", "MG", ["MDG"]),
+    "Malawi": ("MWI", "MW", ["MWI"]),
+    "Mali": ("MLI", "ML", ["MLI"]),
+    "Mauritania": ("MRT", "MR", ["MRT"]),
+    "Mauritius": ("MUS", "MU", ["MUS"]),
+    "Mozambique": ("MOZ", "MZ", ["MOZ"]),
+    "Namibia": ("NAM", "NA", ["NAM"]),
+    "Niger": ("NER", "NE", ["NER"]),
+    "Nigeria": ("NGA", "NG", ["NGA"]),
+    "Rwanda": ("RWA", "RW", ["RWA"]),
+    "Sao Tome and Principe": ("STP", "ST", ["STP"]),
+    "Senegal": ("SEN", "SN", ["SEN"]),
+    "Seychelles": ("SYC", "SC", ["SYC"]),
+    "Sierra Leone": ("SLE", "SL", ["SLE"]),
+    "Somalia": ("SOM", "SO", ["SOM", "SOL"]),  # NE splits Somaliland; OSM/WHO do not
+    "South Africa": ("ZAF", "ZA", ["ZAF"]),
+    "South Sudan": ("SSD", "SS", ["SDS"]),
+    "Sudan": ("SDN", "SD", ["SDN"]),
+    "Tanzania": ("TZA", "TZ", ["TZA"]),
+    "Togo": ("TGO", "TG", ["TGO"]),
+    "Uganda": ("UGA", "UG", ["UGA"]),
+    "Zambia": ("ZMB", "ZM", ["ZMB"]),
+    "Zanzibar": ("TZA", "TZ", ["TZA"]),  # reported separately as TZA-Zanzibar, shares TZ OSM extract
+    "Zimbabwe": ("ZWE", "ZW", ["ZWE"]),
+}
+
+
+def label(country):
+    iso3 = COUNTRIES[country][0]
+    return "TZA-ZNZ" if country == "Zanzibar" else iso3
