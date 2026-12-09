@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Facility-level audit of OpenStreetMap health facilities vs the WHO sub-Saharan Africa public facility list, with MapRoulette-ready fix lists"
+authors:
+  - name: "Frostbyrne"
+version: "1.0.0"
+date-released: "2026-12-09"
+repository-code: "https://github.com/Frostbyrne/health-facility-audit"
