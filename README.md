@@ -1,5 +1,7 @@
 # Health facility audit: OpenStreetMap vs the WHO list of public health facilities in sub-Saharan Africa
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25011718.svg)](https://doi.org/10.5281/zenodo.25011718)
+
 Health planners, NGOs and accessibility models increasingly use OpenStreetMap for health-facility locations. This audit compares OSM, **facility by facility**, with the WHO/KEMRI-Wellcome list of 98,745 public health facilities in sub-Saharan Africa (Maina et al. 2019). It reports what OSM is missing, where the two sources place the same facility far apart, which OSM features are duplicated, and where the WHO list itself is wrong. **Nothing was edited in OpenStreetMap.**
 
 Earlier work measured completeness on grids and in country totals: HeiGIT's ohsomeHeX (2020), Andy South's afrihealthsites (2020), and a 2022 arXiv study. What's new here is facility-level fix lists on current OSM data (2026-12-07), checks of the WHO list itself (which its authors asked for), and a hand-verified precision for every class of finding.
